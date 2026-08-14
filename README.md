@@ -34,7 +34,7 @@ Assesses whether the support response provides high-value helpfulness and explic
 
 ---
 
-## 🚀 Local Installation & Deployment
+## Local Installation & Deployment
 
 Follow these quick setup steps to deploy the application pipeline on your local architecture:
 
